@@ -1,7 +1,27 @@
-# Stock-Predictor
+Stock Price Predictor
 
-Designed and implemented a stock price prediction model using Python and TensorFlow, leveraging
- historical data from the Yahoo Finance API
+A machine learning-based application to predict stock prices using historical data and LSTM (Long Short-Term Memory) neural networks. This project is built using Python, Jupyter Notebook, and TensorFlow/Keras.
 
-  Developed a predictive algorithm based on machine learning techniques to forecast stock prices,
- incorporating features such as moving averages, percentage change.
+🚀 Features
+
+📊 Data preprocessing with historical stock data
+🧠 LSTM model for time-series prediction
+📉 Visualization of predictions vs actual stock prices
+📁 Modular Jupyter Notebooks for easy experimentation
+
+🛠️ Technologies Used
+
+- Python
+- Jupyter Notebook
+- pandas, numpy, matplotlib, seaborn
+- TensorFlow / Keras
+- scikit-learn
+- yfinance (for stock data fetching)
+
+📂 Project Structure
+
+```bash
+Stock-Predictor/
+├── main.ipynb         # Main notebook with full pipeline
+├── model.ipynb        # Model-specific experiments
+├── README.md          # Project documentation
